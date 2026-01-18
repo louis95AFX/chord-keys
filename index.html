@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chord and Key Academy | Elite Music Tuition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">CHORD & KEY</div>
+        
+        <input type="checkbox" id="nav-check">
+        <div class="nav-btn">
+            <label for="nav-check">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">The Virtuosos</a></li>
+            <li><a href="#investment">Memberships</a></li>
+            <li><a href="#contact" class="btn-gold">Book Consultation</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Mastery in Every Note</h1>
+            <p>Bespoke Piano and Guitar tuition for the discerning student.</p>
+            <a href="#lessons" class="cta-button">Explore the Artistry</a>
+        </div>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-header">
+            <h2>The Virtuosos</h2>
+            <p class="subtitle">Guided by mastery, fueled by passion.</p>
+        </div>
+        
+        <div class="instructor-container">
+            <div class="instructor-profile">
+                <div class="profile-frame">
+                    <div class="profile-img louis"></div>
+                </div>
+                <div class="profile-info">
+                    <h3>Louis Phiri</h3>
+                    <span class="specialty">Principal Piano Instructor</span>
+                    <p>With a touch that balances technical precision and deep emotional resonance, Louis Phiri views the piano not just as an instrument, but as a gateway to musical storytelling. Specializing in classical foundations and advanced jazz theory, Louis provides a refined curriculum designed to cultivate both the hands and the heart of the performer.</p>
+                </div>
+            </div>
+    
+            <div class="instructor-profile reverse">
+                <div class="profile-frame">
+                    <div class="profile-img lindo"></div>
+                </div>
+                <div class="profile-info">
+                    <h3>Lindokuhle Ndzima</h3>
+                    <span class="specialty">Master Guitar Clinician</span>
+                    <p>Lindokuhle Ndzima brings a modern artisan’s approach to the guitar. From the intricate nuances of acoustic fingerstyle to the sophisticated phrasing of contemporary electric performance, Lindokuhle focuses on developing a student’s unique "voice." His sessions are a blend of rigorous technique and creative exploration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lessons" class="services">
+        <h2>Our Disciplines</h2>
+        <div class="service-container">
+            <div class="card">
+                <h3>The Grand Piano</h3>
+                <p>From classical foundations to contemporary jazz mastery.</p>
+            </div>
+            <div class="card">
+                <h3>The Artisan Guitar</h3>
+                <p>Acoustic and electric expertise tailored to your unique style.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="investment" class="pricing">
+        <div class="pricing-header">
+            <h2>Memberships</h2>
+            <p class="subtitle">An investment in your artistic legacy.</p>
+        </div>
+    
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <span class="tier-name">The Prelude</span>
+                <div class="price">R2,400<span>/month</span></div>
+                <ul class="features">
+                    <li>Four 45-minute Private Sessions</li>
+                    <li>Personalized Practice Syllabus</li>
+                    <li>Digital Performance Recordings</li>
+                    <li>Quarterly Progress Review</li>
+                </ul>
+                <a href="#contact" class="btn-outline">Select Membership</a>
+            </div>
+    
+            <div class="pricing-card featured">
+                <div class="badge">Most Distinguished</div>
+                <span class="tier-name">The Concerto</span>
+                <div class="price">R3,200<span>/month</span></div>
+                <ul class="features">
+                    <li>Four 60-minute Masterclasses</li>
+                    <li>Bespoke Music Theory Coaching</li>
+                    <li>Priority Scheduling</li>
+                    <li>Invitations to Private Recitals</li>
+                </ul>
+                <a href="#contact" class="cta-button">Select Membership</a>
+            </div>
+    
+            <div class="pricing-card">
+                <span class="tier-name">The Symphony</span>
+                <div class="price">R5,800<span>/month</span></div>
+                <ul class="features">
+                    <li>Eight 60-minute Intensive Sessions</li>
+                    <li>Dual Discipline Study (Piano & Guitar)</li>
+                    <li>24/7 Virtual Tutor Access</li>
+                    <li>Annual Studio Recording Session</li>
+                </ul>
+                <a href="#contact" class="btn-outline">Select Membership</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>The Studio</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item item-1"></div>
+            <div class="gallery-item item-2"></div>
+            <div class="gallery-item item-3"></div>
+        </div>
+    </section>
+    
+    <section id="booking" class="booking">
+        <div class="booking-container">
+            <h2>Reserve Your Session</h2>
+            <p>Experience a complimentary 30-minute consultation to discuss your musical aspirations.</p>
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <select required>
+                    <option value="" disabled selected>Select Discipline</option>
+                    <option value="piano">Piano Mastery</option>
+                    <option value="guitar">Artisan Guitar</option>
+                    <option value="both">Dual Study</option>
+                </select>
+                <textarea placeholder="Tell us about your musical background..." rows="5"></textarea>
+                <button type="submit" class="cta-button">Request Invitation</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="luxury-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">CHORD & KEY</div>
+                <p>Exceptional music tuition for the modern artisan.</p>
+            </div>
+            <div class="footer-info">
+                <h4>Studio Location</h4>
+                <p>Johannesburg, Gauteng</p>
+                <p>South Africa</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect</h4>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Chord and Key Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
